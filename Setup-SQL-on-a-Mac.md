@@ -4,7 +4,7 @@ Setting up SQL Server on a developer's Mac in a container involves a few steps. 
 
 If you haven't already, install Docker on your Mac. You can download it from the official Docker website.
 
-## 2. **Pull SQL Server Docker Image**
+## 2. **Pull SQL Server Image**
 
 Open your terminal and pull the SQL Server Docker image from Microsoft's repository by running:
 
