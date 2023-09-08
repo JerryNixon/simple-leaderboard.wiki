@@ -2,6 +2,8 @@ You will create both a client and a database. The client is a simple snake game,
 
 As the project continues, after a basic database and game show the top 10 leaderboard, we can adjust both the game and database to accomplish even more.
 
+## Architecture
+
 **How will you proceed?** This project has a general plan but has the flexibility to let you design the experience and the code in a way that fits your coding and learning style. Here are two possible architectural approaches you might choose from as you begin. Choose wisely, but don't worry, you can always change your mind.
 
 ## Two-tier architecture
