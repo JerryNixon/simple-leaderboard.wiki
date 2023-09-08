@@ -7,20 +7,21 @@ erDiagram
     gamer ||--o{ score : "has"
     
     game {
-        int id
-        varchar name
+        int id PK
+        varchar name "Required"
     }
 
     gamer {
-        varchar email 
-        varchar name
+        varchar email PK
+        varchar name "Optional"
     }
 
     score {
-        int id
-        varchar gamer_email
-        datetime date
-        bigint score
+        int id PK
+        datetime date "Default: Now"
+        bigint score "Required"
+        varchar gamer_email FK
+        int game_id FK
     }
 ```
 
