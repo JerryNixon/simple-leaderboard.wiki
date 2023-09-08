@@ -1,4 +1,6 @@
-# Installing SQL in a Container & Accessing SQL for Developers
+**Alternately**
+
+> If you don't want to use Docker on Windows, Visual Studio automatically installs SQL Server when you select the `.NET desktop development` workload. You can run the Visual Studio installer and select that workload if you didn't during initial installation. You can access this version of SQL with this server name: `(localdb)\MSSQLLocalDB` and use Windows Authentication when you connect. Visual Studio 2022 installs SQL 2022 (Express edition) which is perfect for this and most projects. 
 
 ## Prerequisites
 - Windows 10+
